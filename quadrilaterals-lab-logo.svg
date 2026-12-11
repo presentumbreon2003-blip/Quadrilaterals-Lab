@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Quadrilaterals Lab logo">
+  <rect width="256" height="256" rx="56" fill="#0d1b3a"/>
+  <polygon points="48,184 72,56 208,40 216,192" fill="none" stroke="#e7edfb" stroke-width="9" stroke-linejoin="round"/>
+  <polygon points="60,120 140,48 212,116 132,188" fill="#7ba4ff" fill-opacity=".38" stroke="#7ba4ff" stroke-width="7" stroke-linejoin="round"/>
+  <g fill="#e7edfb"><circle cx="48" cy="184" r="10"/><circle cx="72" cy="56" r="10"/><circle cx="208" cy="40" r="10"/><circle cx="216" cy="192" r="10"/></g>
+  <g fill="#7ba4ff" stroke="#0d1b3a" stroke-width="4"><circle cx="60" cy="120" r="9"/><circle cx="140" cy="48" r="9"/><circle cx="212" cy="116" r="9"/><circle cx="132" cy="188" r="9"/></g>
+</svg>
